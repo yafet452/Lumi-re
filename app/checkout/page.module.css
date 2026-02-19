@@ -1,0 +1,235 @@
+.page {
+    padding: var(--space-2xl) 0 var(--space-4xl);
+}
+
+.empty,
+.confirmation {
+    text-align: center;
+    padding: var(--space-4xl) 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.checkmark {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.orderNum {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--gold);
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-2xl);
+    margin-bottom: var(--space-2xl);
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    font-size: 13px;
+    color: var(--gray-300);
+    font-weight: 500;
+}
+
+.stepActive {
+    color: var(--black);
+}
+
+.stepCircle {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid var(--gray-300);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.stepActive .stepCircle {
+    border-color: var(--gold);
+    background: var(--gold);
+    color: white;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: var(--space-2xl);
+    align-items: start;
+}
+
+.formTitle {
+    font-size: 22px;
+    margin-bottom: var(--space-xl);
+}
+
+.formRow {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.btnRow {
+    display: flex;
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+}
+
+.paymentOptions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-xl);
+}
+
+.paymentOption {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    border: 1.5px solid var(--gray-300);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.paymentOption input {
+    accent-color: var(--gold);
+}
+
+.cardIcons {
+    font-size: 12px;
+    color: var(--gray-500);
+    margin-left: auto;
+}
+
+.reviewBox {
+    padding: var(--space-md);
+    background: var(--ivory);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-md);
+    position: relative;
+}
+
+.reviewBox h4 {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--space-sm);
+}
+
+.reviewBox p {
+    font-size: 14px;
+    color: var(--gray-700);
+}
+
+.editLink {
+    position: absolute;
+    top: var(--space-md);
+    right: var(--space-md);
+    font-size: 12px;
+    color: var(--gold);
+    text-decoration: underline;
+}
+
+.reviewItems {
+    margin: var(--space-lg) 0;
+}
+
+.reviewItem {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) 0;
+    border-bottom: 1px solid var(--gray-100);
+}
+
+.reviewImg {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-sm);
+    background: var(--ivory);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    color: var(--gold);
+}
+
+.summary {
+    position: sticky;
+    top: calc(var(--header-height) + 20px);
+    padding: var(--space-xl);
+    background: var(--ivory);
+    border-radius: var(--radius-lg);
+}
+
+.summaryTitle {
+    font-size: 18px;
+    margin-bottom: var(--space-lg);
+}
+
+.summaryItems {
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--gray-300);
+}
+
+.summaryItem {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: var(--space-sm);
+    color: var(--gray-700);
+}
+
+.summaryLine {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: var(--space-sm);
+}
+
+.summaryTotal {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 700;
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--gray-300);
+    margin-top: var(--space-md);
+}
+
+.freeShipNote {
+    font-size: 12px;
+    color: var(--gold);
+    margin-top: var(--space-md);
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .formRow {
+        flex-direction: column;
+    }
+}
